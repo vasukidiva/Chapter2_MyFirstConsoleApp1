@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Chapter2_MyFirstConsoleApp1": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
